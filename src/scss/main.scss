@@ -1,0 +1,248 @@
+@import url(./fonts.scss);
+
+:root {
+    --font-family: 'OpenSans', sans-serif;   
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+.contianer {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+body {
+    background: #efeff2;
+}
+
+.nav {
+    padding: 0px 30px;
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav__title {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 120%;
+    text-transform: uppercase;
+    color: #3f3f3f;
+}
+
+.nav__button {
+    border-radius: 10px;
+    padding: 10px 20px;
+    background: #3f3f3f;
+    color: #fff;
+}
+
+.find {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 30px;
+}
+
+input {
+    border-radius: 4px 0 0 4px;
+    background: #fff;
+    padding: 10px 300px 10px 20px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.search__btn {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 120%;
+    border-radius: 0 4px 4px 0;
+    padding: 8px 12px;
+    background: #3f3f3f;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.card {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border-radius: 6px;
+    background: #fff;
+
+}
+
+.card__right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.card__avatar {
+    border: 1px solid #3f3f3f;
+    border-radius: 6px;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.card__right_btn {
+    border-radius: 6px;
+    background: #3f3f3f;
+    padding: 9px 15px;
+}
+
+.card__right_btn_link{
+    font-family: var(--font-family);
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 120%;
+    color: #fff;
+    cursor: pointer;
+} 
+
+.card__left {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card__login,
+.card__repositories,
+.card__createdate,
+.card__followers,
+.card__following {
+  font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 120%;
+    color: #3f3f3f;
+}
+
+.repos {
+    padding-top: 30px;
+    text-align: center;
+}
+
+.repos__sort-title {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 120%;
+    text-transform: capitalize;
+    color: #3f3f3f;
+    padding-bottom: 15px;
+}
+
+.repos__sort-btns {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.repos__sort-btns button {
+    background: #e2e2e2;
+    border: none;
+    border-radius: 4px;
+    padding: 7px 37px;
+    cursor: pointer;
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 120%;
+    text-transform: capitalize;
+    color: #3f3f3f;
+    transition: 0.2s;
+    color: #333;
+}
+
+.repos__sort-btns button:hover {
+  background: #fff;
+}
+
+.repos__sort-btns button:active {
+  background: #333;
+  color: #fff;
+}
+
+.repos__lists {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.repos__list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 260px;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.repos__info {
+    text-align: left;
+}
+
+.repos__name {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 120%;
+    color: #000;
+    text-transform: uppercase;
+}
+
+.star__count {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 120%;
+    color: #000;
+}
+
+.create__date {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 120%;
+    color: #000;
+}
+
+.repos__list_btn {
+    border-radius: 6px;
+    background: #3f3f3f;
+    padding: 9px 15px;
+}
+
+.repos__list_btn_link {
+    color: #fff;
+    font-family: var(--font-family);
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 120%;
+    cursor: pointer;
+}
+
+
+
+
+
